@@ -1,0 +1,12 @@
+{
+  "name": "food",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Hôm nay ăn gì? - chọn món ăn ngẫu nhiên",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
