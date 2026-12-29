@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hôm nay ăn gì?</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="fireworks" aria-hidden="true"></canvas>
+  <canvas id="confetti" aria-hidden="true"></canvas>
+
+  <main class="app">
+    <header class="header">
+      <h1>Hôm nay ăn gì<span>?</span></h1>
+      <p>Đói thì cứ bấm, để số phận chọn giùm.</p>
+    </header>
+
+    <section class="banner" id="banner" aria-label="Ảnh món ăn">
+      <div class="slides" id="slides"></div>
+
+      <div class="progress" aria-hidden="true"><span id="progress"></span></div>
+
+      <div class="result" id="result" aria-live="polite">
+        <div class="result-label">🎉 Hôm nay ăn 🎉</div>
+        <div class="result-name" id="resultName"></div>
+        <div class="tags result-tags" id="resultTags"></div>
+      </div>
+
+      <button class="banner-close" id="closeResult" type="button">Xem tiếp ảnh ✕</button>
+
+      <div class="empty" id="empty">
+        <div class="empty-icon">🍽️</div>
+        <p>Chưa có món nào thuộc thể loại này.<br>Chọn thể loại khác nhé!</p>
+      </div>
+    </section>
+
+    <button class="spin-btn" id="spinBtn" type="button">Bấm đê</button>
+    <p class="pool-info" id="poolInfo"></p>
+
+    <section class="filters">
+      <h2>Chọn thể loại <small>(chọn nhiều cái cùng lúc được)</small></h2>
+      <div class="chips" id="chips"></div>
+    </section>
+  </main>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
